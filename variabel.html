@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh Variabel</title>
+    <style>
+        :root{
+            --warnaPriamry:lightblue;
+            --warnaSekunder:rgb(132, 186, 229);
+            --warnaTeks: white;
+            --padding:10px;
+            --radius:10px;
+            --warna-hover:rgb(108, 154, 189);
+            --sizeIsi:12px;
+        }
+
+        body{
+            font-family: Arial;
+            background-color: var(--warnaPriamry);
+            color: var(--warnaTeks);
+            padding: var(--padding);
+        }
+
+        button{
+            background-color: var(--warnaSekunder);
+            color: var(--warnaTeks);
+            padding: var(--padding);
+            border: none;
+            border-radius: var(--radius);
+            cursor: pointer;
+            font-size: var(--sizeIsi);
+        }
+
+        button:hover{
+            background-color: var(--warna-hover);
+        }
+    </style>
+</head>
+<body>
+   <h1>Belajar Variabel CSS</h1> 
+   <button>Klik Saya</button>
+   <b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem incidunt nihil exercitationem non, inventore ipsa laborum dolores perspiciatis impedit blanditiis! Itaque suscipit atque eligendi nihil?
+   </b>
+</body>
+</html>
